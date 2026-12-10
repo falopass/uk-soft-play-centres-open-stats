@@ -1,0 +1,151 @@
+city,region,venue_count
+London,Greenwich,79
+Glasgow,Glasgow City,21
+Bristol,South Gloucestershire,15
+Sheffield,Sheffield,12
+Nottingham,Nottingham,12
+Southampton,Southampton,12
+Birmingham,Solihull,11
+Leicester,Leicester,10
+Liverpool,Liverpool,8
+Leeds,Leeds,7
+Warrington,Warrington,7
+Bradford,Bradford,7
+Doncaster,Doncaster,6
+Manchester,Bury,6
+Derby,Derby,6
+Milton Keynes,Milton Keynes,6
+Rotherham,Rotherham,6
+Wigan,Wigan,6
+Crawley,West Sussex,6
+Halifax,Calderdale,5
+Stockport,Stockport,5
+Cardiff,Cardiff,5
+Northwich,Cheshire West and Chester,5
+Peterborough,Peterborough,5
+Walsall,Walsall,5
+Telford,Telford and Wrekin,5
+Blackpool,Lancashire,5
+Edinburgh,City of Edinburgh,5
+Portsmouth,Portsmouth,5
+Epsom,Surrey,4
+Romford,Havering,4
+Poole,"Bournemouth, Christchurch and Poole",4
+Rhyl,Denbighshire,4
+Coventry,Coventry,4
+Wrexham,Wrexham,4
+Wakefield,Wakefield,4
+Newcastle upon Tyne,Newcastle upon Tyne,4
+Stoke-on-Trent,Stoke-on-Trent,4
+Hemel Hempstead,Hertfordshire,4
+Solihull,Solihull,4
+Stevenage,Hertfordshire,3
+Preston,Lancashire,3
+Carlisle,Cumberland,3
+Darlington,Darlington,3
+Hull,"Kingston upon Hull, City of",3
+Weston-super-Mare,North Somerset,3
+Hastings,East Sussex,3
+Maidenhead,Buckinghamshire,3
+Luton,Luton,3
+Bridgwater,Somerset,3
+Nuneaton,Warwickshire,3
+Rugby,Warwickshire,3
+Stockton-on-Tees,Stockton-on-Tees,3
+Dalkeith,Midlothian,3
+Cupar,Fife,3
+Chesterfield,Derbyshire,3
+Swansea,Swansea,3
+Dunstable,Central Bedfordshire,3
+Bolton,Bolton,3
+Chester,Flintshire,3
+Durham,County Durham,3
+Grantham,Lincolnshire,3
+Rushden,North Northamptonshire,2
+Basildon,Essex,2
+Widnes,Halton,2
+Aberdare,Rhondda Cynon Taf,2
+Kettering,North Northamptonshire,2
+Fleet,Hampshire,2
+Chelmsford,Essex,2
+Worthing,West Sussex,2
+Stafford,Staffordshire,2
+King's Lynn,Norfolk,2
+Watford,Hertfordshire,2
+Craigavon,"Armagh City, Banbridge and Craigavon",2
+Blandford Forum,Dorset,2
+Castleford,Wakefield,2
+Bury St. Edmunds,Suffolk,2
+Tiverton,Devon,2
+Harlow,Essex,2
+Epping,Essex,2
+Lytham St Annes,Lancashire,2
+Matlock,Derbyshire,2
+Ashington,Northumberland,2
+Merton,Merton,2
+Brentwood,Essex,2
+Tamworth,Staffordshire,2
+Dunfermline,Fife,2
+Bishop's Stortford,Essex,2
+Orpington,Bromley,2
+Huddersfield,Kirklees,2
+Dorking,Surrey,2
+Evesham,Worcestershire,2
+Canterbury,Kent,2
+Greenhithe,Kent,2
+Newquay,Cornwall,2
+Cwmbran,Torfaen,2
+Cambridge,Cambridgeshire,2
+North Shields,North Tyneside,2
+Prescot,Knowsley,2
+Bridgend,Bridgend,2
+Wokingham,Wokingham,2
+York,York,2
+Reading,Reading,2
+Pontyclun,Rhondda Cynon Taf,2
+Croydon,Croydon,2
+Eastbourne,East Sussex,2
+Hitchin,Hertfordshire,2
+Mansfield,Nottinghamshire,2
+Hartlepool,Hartlepool,2
+Oswestry,Shropshire,2
+New Malden,Kingston upon Thames,2
+Caterham,Surrey,2
+Shipley,Bradford,2
+Birchington,Kent,2
+Harrogate,North Yorkshire,2
+Bicester,Oxfordshire,2
+Uxbridge,Hillingdon,2
+Henley-on-Thames,Oxfordshire,2
+Bournemouth,"Bournemouth, Christchurch and Poole",2
+Birkenhead,Wirral,2
+Daventry,West Northamptonshire,2
+Guildford,Surrey,2
+Great Yarmouth,Norfolk,2
+Barry,Vale of Glamorgan,2
+Kirkcaldy,Fife,2
+Perth,Perth and Kinross,2
+Cannock,Staffordshire,2
+Chessington,Kingston upon Thames,2
+Ammanford,Carmarthenshire,2
+Leek,Staffordshire,2
+Ipswich,Suffolk,2
+Swanley,Kent,2
+Romsey,Hampshire,2
+Redruth,Cornwall,2
+St Neots,Cambridgeshire,2
+Callington,Cornwall,2
+Penrith,Westmorland and Furness,2
+Norwich,Norfolk,2
+Colchester,Essex,2
+Washington,Sunderland,2
+Camberley,Surrey,2
+Leighton Buzzard,Central Bedfordshire,2
+Cramlington,Northumberland,2
+Lanark,South Lanarkshire,2
+West Bromwich,Sandwell,2
+Leamington Spa,Warwickshire,2
+Galashiels,Scottish Borders,2
+Beverley,East Riding of Yorkshire,2
+Maidstone,Kent,2
+Keighley,Bradford,2

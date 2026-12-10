@@ -1,0 +1,1271 @@
+{
+  "domain": "softplaymap.co.uk",
+  "generated_at": "2026-12-05T02:20:11.399Z",
+  "verified_venues": 899,
+  "regions_count": 190,
+  "cities_count": 467,
+  "by_region": [
+    {
+      "region": "Surrey",
+      "count": 22
+    },
+    {
+      "region": "Essex",
+      "count": 22
+    },
+    {
+      "region": "Hertfordshire",
+      "count": 20
+    },
+    {
+      "region": "Lancashire",
+      "count": 19
+    },
+    {
+      "region": "Kent",
+      "count": 18
+    },
+    {
+      "region": "Nottinghamshire",
+      "count": 17
+    },
+    {
+      "region": "Warwickshire",
+      "count": 16
+    },
+    {
+      "region": "Glasgow City",
+      "count": 14
+    },
+    {
+      "region": "Bradford",
+      "count": 14
+    },
+    {
+      "region": "Staffordshire",
+      "count": 13
+    },
+    {
+      "region": "Cornwall",
+      "count": 12
+    },
+    {
+      "region": "Sheffield",
+      "count": 11
+    },
+    {
+      "region": "Somerset",
+      "count": 11
+    },
+    {
+      "region": "East Sussex",
+      "count": 11
+    },
+    {
+      "region": "Derbyshire",
+      "count": 11
+    },
+    {
+      "region": "Leeds",
+      "count": 10
+    },
+    {
+      "region": "Hampshire",
+      "count": 10
+    },
+    {
+      "region": "West Sussex",
+      "count": 10
+    },
+    {
+      "region": "Rotherham",
+      "count": 10
+    },
+    {
+      "region": "Suffolk",
+      "count": 10
+    },
+    {
+      "region": "Kirklees",
+      "count": 10
+    },
+    {
+      "region": "Southampton",
+      "count": 10
+    },
+    {
+      "region": "Islington",
+      "count": 10
+    },
+    {
+      "region": "Norfolk",
+      "count": 9
+    },
+    {
+      "region": "Greenwich",
+      "count": 9
+    },
+    {
+      "region": "Devon",
+      "count": 9
+    },
+    {
+      "region": "Bristol, City of",
+      "count": 9
+    },
+    {
+      "region": "Lincolnshire",
+      "count": 8
+    },
+    {
+      "region": "Wigan",
+      "count": 8
+    },
+    {
+      "region": "Cheshire West and Chester",
+      "count": 8
+    },
+    {
+      "region": "Merton",
+      "count": 8
+    },
+    {
+      "region": "Leicestershire",
+      "count": 8
+    },
+    {
+      "region": "Fife",
+      "count": 8
+    },
+    {
+      "region": "Southwark",
+      "count": 7
+    },
+    {
+      "region": "Leicester",
+      "count": 7
+    },
+    {
+      "region": "Wakefield",
+      "count": 7
+    },
+    {
+      "region": "Bournemouth, Christchurch and Poole",
+      "count": 7
+    },
+    {
+      "region": "Cambridgeshire",
+      "count": 7
+    },
+    {
+      "region": "Birmingham",
+      "count": 7
+    },
+    {
+      "region": "Northumberland",
+      "count": 7
+    },
+    {
+      "region": "Ealing",
+      "count": 7
+    },
+    {
+      "region": "County Durham",
+      "count": 7
+    },
+    {
+      "region": "Warrington",
+      "count": 7
+    },
+    {
+      "region": "Central Bedfordshire",
+      "count": 7
+    },
+    {
+      "region": "Oxfordshire",
+      "count": 7
+    },
+    {
+      "region": "Barnet",
+      "count": 6
+    },
+    {
+      "region": "Doncaster",
+      "count": 6
+    },
+    {
+      "region": "Rhondda Cynon Taf",
+      "count": 6
+    },
+    {
+      "region": "Calderdale",
+      "count": 6
+    },
+    {
+      "region": "Milton Keynes",
+      "count": 6
+    },
+    {
+      "region": "Cardiff",
+      "count": 6
+    },
+    {
+      "region": "Gloucestershire",
+      "count": 6
+    },
+    {
+      "region": "Hackney",
+      "count": 6
+    },
+    {
+      "region": "Walsall",
+      "count": 6
+    },
+    {
+      "region": "Telford and Wrekin",
+      "count": 6
+    },
+    {
+      "region": "City of Edinburgh",
+      "count": 6
+    },
+    {
+      "region": "Portsmouth",
+      "count": 6
+    },
+    {
+      "region": "Cumberland",
+      "count": 5
+    },
+    {
+      "region": "Bromley",
+      "count": 5
+    },
+    {
+      "region": "North Somerset",
+      "count": 5
+    },
+    {
+      "region": "Derby",
+      "count": 5
+    },
+    {
+      "region": "Dorset",
+      "count": 5
+    },
+    {
+      "region": "Peterborough",
+      "count": 5
+    },
+    {
+      "region": "Worcestershire",
+      "count": 5
+    },
+    {
+      "region": "Liverpool",
+      "count": 5
+    },
+    {
+      "region": "Buckinghamshire",
+      "count": 5
+    },
+    {
+      "region": "South Lanarkshire",
+      "count": 5
+    },
+    {
+      "region": "Denbighshire",
+      "count": 5
+    },
+    {
+      "region": "Solihull",
+      "count": 5
+    },
+    {
+      "region": "West Northamptonshire",
+      "count": 5
+    },
+    {
+      "region": "Shropshire",
+      "count": 5
+    },
+    {
+      "region": "Kingston upon Thames",
+      "count": 5
+    },
+    {
+      "region": "North Yorkshire",
+      "count": 5
+    },
+    {
+      "region": "North Northamptonshire",
+      "count": 4
+    },
+    {
+      "region": "Havering",
+      "count": 4
+    },
+    {
+      "region": "Tameside",
+      "count": 4
+    },
+    {
+      "region": "Stockport",
+      "count": 4
+    },
+    {
+      "region": "Lambeth",
+      "count": 4
+    },
+    {
+      "region": "Enfield",
+      "count": 4
+    },
+    {
+      "region": "Wandsworth",
+      "count": 4
+    },
+    {
+      "region": "Tower Hamlets",
+      "count": 4
+    },
+    {
+      "region": "Hammersmith and Fulham",
+      "count": 4
+    },
+    {
+      "region": "North Lanarkshire",
+      "count": 4
+    },
+    {
+      "region": "Midlothian",
+      "count": 4
+    },
+    {
+      "region": "West Lothian",
+      "count": 4
+    },
+    {
+      "region": "Coventry",
+      "count": 4
+    },
+    {
+      "region": "Thurrock",
+      "count": 4
+    },
+    {
+      "region": "Sandwell",
+      "count": 4
+    },
+    {
+      "region": "Wrexham",
+      "count": 4
+    },
+    {
+      "region": "Croydon",
+      "count": 4
+    },
+    {
+      "region": "Sefton",
+      "count": 4
+    },
+    {
+      "region": "Swansea",
+      "count": 4
+    },
+    {
+      "region": "Lewisham",
+      "count": 4
+    },
+    {
+      "region": "Newcastle upon Tyne",
+      "count": 4
+    },
+    {
+      "region": "East Riding of Yorkshire",
+      "count": 4
+    },
+    {
+      "region": "Nottingham",
+      "count": 4
+    },
+    {
+      "region": "Halton",
+      "count": 3
+    },
+    {
+      "region": "Trafford",
+      "count": 3
+    },
+    {
+      "region": "Darlington",
+      "count": 3
+    },
+    {
+      "region": "Kingston upon Hull, City of",
+      "count": 3
+    },
+    {
+      "region": "Aberdeenshire",
+      "count": 3
+    },
+    {
+      "region": "Luton",
+      "count": 3
+    },
+    {
+      "region": "Hillingdon",
+      "count": 3
+    },
+    {
+      "region": "North Tyneside",
+      "count": 3
+    },
+    {
+      "region": "Stockton-on-Tees",
+      "count": 3
+    },
+    {
+      "region": "South Gloucestershire",
+      "count": 3
+    },
+    {
+      "region": "Kensington and Chelsea",
+      "count": 3
+    },
+    {
+      "region": "Mid and East Antrim",
+      "count": 3
+    },
+    {
+      "region": "East Dunbartonshire",
+      "count": 3
+    },
+    {
+      "region": "Cheshire East",
+      "count": 3
+    },
+    {
+      "region": "Wirral",
+      "count": 3
+    },
+    {
+      "region": "Vale of Glamorgan",
+      "count": 3
+    },
+    {
+      "region": "Wiltshire",
+      "count": 3
+    },
+    {
+      "region": "Stoke-on-Trent",
+      "count": 3
+    },
+    {
+      "region": "Blackpool",
+      "count": 3
+    },
+    {
+      "region": "Scottish Borders",
+      "count": 3
+    },
+    {
+      "region": "Bolton",
+      "count": 3
+    },
+    {
+      "region": "Carmarthenshire",
+      "count": 3
+    },
+    {
+      "region": "Newry, Mourne and Down",
+      "count": 3
+    },
+    {
+      "region": "Westmorland and Furness",
+      "count": 3
+    },
+    {
+      "region": "Bury",
+      "count": 3
+    },
+    {
+      "region": "West Berkshire",
+      "count": 2
+    },
+    {
+      "region": "South Tyneside",
+      "count": 2
+    },
+    {
+      "region": "Bexley",
+      "count": 2
+    },
+    {
+      "region": "North Lincolnshire",
+      "count": 2
+    },
+    {
+      "region": "Armagh City, Banbridge and Craigavon",
+      "count": 2
+    },
+    {
+      "region": "Westminster",
+      "count": 2
+    },
+    {
+      "region": "Windsor and Maidenhead",
+      "count": 2
+    },
+    {
+      "region": "Harrow",
+      "count": 2
+    },
+    {
+      "region": "Caerphilly",
+      "count": 2
+    },
+    {
+      "region": "Torfaen",
+      "count": 2
+    },
+    {
+      "region": "Knowsley",
+      "count": 2
+    },
+    {
+      "region": "Bridgend",
+      "count": 2
+    },
+    {
+      "region": "Wokingham",
+      "count": 2
+    },
+    {
+      "region": "York",
+      "count": 2
+    },
+    {
+      "region": "Flintshire",
+      "count": 2
+    },
+    {
+      "region": "Hartlepool",
+      "count": 2
+    },
+    {
+      "region": "Neath Port Talbot",
+      "count": 2
+    },
+    {
+      "region": "St. Helens",
+      "count": 2
+    },
+    {
+      "region": "Manchester",
+      "count": 2
+    },
+    {
+      "region": "Perth and Kinross",
+      "count": 2
+    },
+    {
+      "region": "East Lothian",
+      "count": 2
+    },
+    {
+      "region": "Gwynedd",
+      "count": 2
+    },
+    {
+      "region": "Camden",
+      "count": 2
+    },
+    {
+      "region": "Pembrokeshire",
+      "count": 2
+    },
+    {
+      "region": "Dumfries and Galloway",
+      "count": 2
+    },
+    {
+      "region": "Richmond upon Thames",
+      "count": 2
+    },
+    {
+      "region": "Sunderland",
+      "count": 2
+    },
+    {
+      "region": "Na h-Eileanan Siar",
+      "count": 2
+    },
+    {
+      "region": "Ceredigion",
+      "count": 2
+    },
+    {
+      "region": "East Ayrshire",
+      "count": 2
+    },
+    {
+      "region": "Inverclyde",
+      "count": 2
+    },
+    {
+      "region": "North Ayrshire",
+      "count": 2
+    },
+    {
+      "region": "Swindon",
+      "count": 1
+    },
+    {
+      "region": "East Renfrewshire",
+      "count": 1
+    },
+    {
+      "region": "Isle of Anglesey",
+      "count": 1
+    },
+    {
+      "region": "Renfrewshire",
+      "count": 1
+    },
+    {
+      "region": "Rutland",
+      "count": 1
+    },
+    {
+      "region": "West Dunbartonshire",
+      "count": 1
+    },
+    {
+      "region": "Torbay",
+      "count": 1
+    },
+    {
+      "region": "Fermanagh and Omagh",
+      "count": 1
+    },
+    {
+      "region": "Redbridge",
+      "count": 1
+    },
+    {
+      "region": "Bath and North East Somerset",
+      "count": 1
+    },
+    {
+      "region": "Gateshead",
+      "count": 1
+    },
+    {
+      "region": "Brent",
+      "count": 1
+    },
+    {
+      "region": "Southend-on-Sea",
+      "count": 1
+    },
+    {
+      "region": "Newham",
+      "count": 1
+    },
+    {
+      "region": "Reading",
+      "count": 1
+    },
+    {
+      "region": "Rochdale",
+      "count": 1
+    },
+    {
+      "region": "Stirling",
+      "count": 1
+    },
+    {
+      "region": "Wolverhampton",
+      "count": 1
+    },
+    {
+      "region": "Barking and Dagenham",
+      "count": 1
+    },
+    {
+      "region": "Herefordshire, County of",
+      "count": 1
+    },
+    {
+      "region": "Plymouth",
+      "count": 1
+    },
+    {
+      "region": "Mid Ulster",
+      "count": 1
+    },
+    {
+      "region": "Waltham Forest",
+      "count": 1
+    },
+    {
+      "region": "Falkirk",
+      "count": 1
+    },
+    {
+      "region": "Blackburn with Darwen",
+      "count": 1
+    },
+    {
+      "region": "Bracknell Forest",
+      "count": 1
+    },
+    {
+      "region": "Dudley",
+      "count": 1
+    },
+    {
+      "region": "Haringey",
+      "count": 1
+    },
+    {
+      "region": "Conwy",
+      "count": 1
+    },
+    {
+      "region": "Medway",
+      "count": 1
+    },
+    {
+      "region": "Belfast",
+      "count": 1
+    },
+    {
+      "region": "Causeway Coast and Glens",
+      "count": 1
+    },
+    {
+      "region": "Newport",
+      "count": 1
+    },
+    {
+      "region": "Brighton and Hove",
+      "count": 1
+    },
+    {
+      "region": "Redcar and Cleveland",
+      "count": 1
+    },
+    {
+      "region": "Highland",
+      "count": 1
+    },
+    {
+      "region": "Barnsley",
+      "count": 1
+    }
+  ],
+  "top_cities": [
+    {
+      "city": "London",
+      "region": "Greenwich",
+      "count": 79
+    },
+    {
+      "city": "Glasgow",
+      "region": "Glasgow City",
+      "count": 21
+    },
+    {
+      "city": "Bristol",
+      "region": "South Gloucestershire",
+      "count": 15
+    },
+    {
+      "city": "Sheffield",
+      "region": "Sheffield",
+      "count": 12
+    },
+    {
+      "city": "Nottingham",
+      "region": "Nottingham",
+      "count": 12
+    },
+    {
+      "city": "Southampton",
+      "region": "Southampton",
+      "count": 12
+    },
+    {
+      "city": "Birmingham",
+      "region": "Solihull",
+      "count": 11
+    },
+    {
+      "city": "Leicester",
+      "region": "Leicester",
+      "count": 10
+    },
+    {
+      "city": "Liverpool",
+      "region": "Liverpool",
+      "count": 8
+    },
+    {
+      "city": "Leeds",
+      "region": "Leeds",
+      "count": 7
+    },
+    {
+      "city": "Warrington",
+      "region": "Warrington",
+      "count": 7
+    },
+    {
+      "city": "Bradford",
+      "region": "Bradford",
+      "count": 7
+    },
+    {
+      "city": "Doncaster",
+      "region": "Doncaster",
+      "count": 6
+    },
+    {
+      "city": "Manchester",
+      "region": "Bury",
+      "count": 6
+    },
+    {
+      "city": "Derby",
+      "region": "Derby",
+      "count": 6
+    },
+    {
+      "city": "Milton Keynes",
+      "region": "Milton Keynes",
+      "count": 6
+    },
+    {
+      "city": "Rotherham",
+      "region": "Rotherham",
+      "count": 6
+    },
+    {
+      "city": "Wigan",
+      "region": "Wigan",
+      "count": 6
+    },
+    {
+      "city": "Crawley",
+      "region": "West Sussex",
+      "count": 6
+    },
+    {
+      "city": "Halifax",
+      "region": "Calderdale",
+      "count": 5
+    },
+    {
+      "city": "Stockport",
+      "region": "Stockport",
+      "count": 5
+    },
+    {
+      "city": "Cardiff",
+      "region": "Cardiff",
+      "count": 5
+    },
+    {
+      "city": "Northwich",
+      "region": "Cheshire West and Chester",
+      "count": 5
+    },
+    {
+      "city": "Peterborough",
+      "region": "Peterborough",
+      "count": 5
+    },
+    {
+      "city": "Walsall",
+      "region": "Walsall",
+      "count": 5
+    },
+    {
+      "city": "Telford",
+      "region": "Telford and Wrekin",
+      "count": 5
+    },
+    {
+      "city": "Blackpool",
+      "region": "Lancashire",
+      "count": 5
+    },
+    {
+      "city": "Edinburgh",
+      "region": "City of Edinburgh",
+      "count": 5
+    },
+    {
+      "city": "Portsmouth",
+      "region": "Portsmouth",
+      "count": 5
+    },
+    {
+      "city": "Epsom",
+      "region": "Surrey",
+      "count": 4
+    },
+    {
+      "city": "Romford",
+      "region": "Havering",
+      "count": 4
+    },
+    {
+      "city": "Poole",
+      "region": "Bournemouth, Christchurch and Poole",
+      "count": 4
+    },
+    {
+      "city": "Rhyl",
+      "region": "Denbighshire",
+      "count": 4
+    },
+    {
+      "city": "Coventry",
+      "region": "Coventry",
+      "count": 4
+    },
+    {
+      "city": "Wrexham",
+      "region": "Wrexham",
+      "count": 4
+    },
+    {
+      "city": "Wakefield",
+      "region": "Wakefield",
+      "count": 4
+    },
+    {
+      "city": "Newcastle upon Tyne",
+      "region": "Newcastle upon Tyne",
+      "count": 4
+    },
+    {
+      "city": "Stoke-on-Trent",
+      "region": "Stoke-on-Trent",
+      "count": 4
+    },
+    {
+      "city": "Hemel Hempstead",
+      "region": "Hertfordshire",
+      "count": 4
+    },
+    {
+      "city": "Solihull",
+      "region": "Solihull",
+      "count": 4
+    },
+    {
+      "city": "Stevenage",
+      "region": "Hertfordshire",
+      "count": 3
+    },
+    {
+      "city": "Preston",
+      "region": "Lancashire",
+      "count": 3
+    },
+    {
+      "city": "Carlisle",
+      "region": "Cumberland",
+      "count": 3
+    },
+    {
+      "city": "Darlington",
+      "region": "Darlington",
+      "count": 3
+    },
+    {
+      "city": "Hull",
+      "region": "Kingston upon Hull, City of",
+      "count": 3
+    },
+    {
+      "city": "Weston-super-Mare",
+      "region": "North Somerset",
+      "count": 3
+    },
+    {
+      "city": "Hastings",
+      "region": "East Sussex",
+      "count": 3
+    },
+    {
+      "city": "Maidenhead",
+      "region": "Buckinghamshire",
+      "count": 3
+    },
+    {
+      "city": "Luton",
+      "region": "Luton",
+      "count": 3
+    },
+    {
+      "city": "Bridgwater",
+      "region": "Somerset",
+      "count": 3
+    },
+    {
+      "city": "Nuneaton",
+      "region": "Warwickshire",
+      "count": 3
+    },
+    {
+      "city": "Rugby",
+      "region": "Warwickshire",
+      "count": 3
+    },
+    {
+      "city": "Stockton-on-Tees",
+      "region": "Stockton-on-Tees",
+      "count": 3
+    },
+    {
+      "city": "Dalkeith",
+      "region": "Midlothian",
+      "count": 3
+    },
+    {
+      "city": "Cupar",
+      "region": "Fife",
+      "count": 3
+    },
+    {
+      "city": "Chesterfield",
+      "region": "Derbyshire",
+      "count": 3
+    },
+    {
+      "city": "Swansea",
+      "region": "Swansea",
+      "count": 3
+    },
+    {
+      "city": "Dunstable",
+      "region": "Central Bedfordshire",
+      "count": 3
+    },
+    {
+      "city": "Bolton",
+      "region": "Bolton",
+      "count": 3
+    },
+    {
+      "city": "Chester",
+      "region": "Flintshire",
+      "count": 3
+    },
+    {
+      "city": "Durham",
+      "region": "County Durham",
+      "count": 3
+    },
+    {
+      "city": "Grantham",
+      "region": "Lincolnshire",
+      "count": 3
+    },
+    {
+      "city": "Rushden",
+      "region": "North Northamptonshire",
+      "count": 2
+    },
+    {
+      "city": "Basildon",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Widnes",
+      "region": "Halton",
+      "count": 2
+    },
+    {
+      "city": "Aberdare",
+      "region": "Rhondda Cynon Taf",
+      "count": 2
+    },
+    {
+      "city": "Kettering",
+      "region": "North Northamptonshire",
+      "count": 2
+    },
+    {
+      "city": "Fleet",
+      "region": "Hampshire",
+      "count": 2
+    },
+    {
+      "city": "Chelmsford",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Worthing",
+      "region": "West Sussex",
+      "count": 2
+    },
+    {
+      "city": "Stafford",
+      "region": "Staffordshire",
+      "count": 2
+    },
+    {
+      "city": "King's Lynn",
+      "region": "Norfolk",
+      "count": 2
+    },
+    {
+      "city": "Watford",
+      "region": "Hertfordshire",
+      "count": 2
+    },
+    {
+      "city": "Craigavon",
+      "region": "Armagh City, Banbridge and Craigavon",
+      "count": 2
+    },
+    {
+      "city": "Blandford Forum",
+      "region": "Dorset",
+      "count": 2
+    },
+    {
+      "city": "Castleford",
+      "region": "Wakefield",
+      "count": 2
+    },
+    {
+      "city": "Bury St. Edmunds",
+      "region": "Suffolk",
+      "count": 2
+    },
+    {
+      "city": "Tiverton",
+      "region": "Devon",
+      "count": 2
+    },
+    {
+      "city": "Harlow",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Epping",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Lytham St Annes",
+      "region": "Lancashire",
+      "count": 2
+    },
+    {
+      "city": "Matlock",
+      "region": "Derbyshire",
+      "count": 2
+    },
+    {
+      "city": "Ashington",
+      "region": "Northumberland",
+      "count": 2
+    },
+    {
+      "city": "Merton",
+      "region": "Merton",
+      "count": 2
+    },
+    {
+      "city": "Brentwood",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Tamworth",
+      "region": "Staffordshire",
+      "count": 2
+    },
+    {
+      "city": "Dunfermline",
+      "region": "Fife",
+      "count": 2
+    },
+    {
+      "city": "Bishop's Stortford",
+      "region": "Essex",
+      "count": 2
+    },
+    {
+      "city": "Orpington",
+      "region": "Bromley",
+      "count": 2
+    },
+    {
+      "city": "Huddersfield",
+      "region": "Kirklees",
+      "count": 2
+    },
+    {
+      "city": "Dorking",
+      "region": "Surrey",
+      "count": 2
+    },
+    {
+      "city": "Evesham",
+      "region": "Worcestershire",
+      "count": 2
+    },
+    {
+      "city": "Canterbury",
+      "region": "Kent",
+      "count": 2
+    },
+    {
+      "city": "Greenhithe",
+      "region": "Kent",
+      "count": 2
+    },
+    {
+      "city": "Newquay",
+      "region": "Cornwall",
+      "count": 2
+    },
+    {
+      "city": "Cwmbran",
+      "region": "Torfaen",
+      "count": 2
+    },
+    {
+      "city": "Cambridge",
+      "region": "Cambridgeshire",
+      "count": 2
+    },
+    {
+      "city": "North Shields",
+      "region": "North Tyneside",
+      "count": 2
+    },
+    {
+      "city": "Prescot",
+      "region": "Knowsley",
+      "count": 2
+    },
+    {
+      "city": "Bridgend",
+      "region": "Bridgend",
+      "count": 2
+    }
+  ]
+}
