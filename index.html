@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UK Indoor Soft Play Centres Open Geographic Statistics — Open MIT Dataset</title>
+  <meta name="description" content="Open JSON and CSV regional and city distribution of 879 UK indoor soft play centres across 190 regions and local authorities." />
+  <link rel="canonical" href="https://falopass.github.io/uk-soft-play-centres-open-stats/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "UK Indoor Soft Play Centres Open Geographic Statistics",
+  "description": "Open JSON and CSV regional and city distribution of 879 UK indoor soft play centres across 190 regions and local authorities.",
+  "url": "https://falopass.github.io/uk-soft-play-centres-open-stats/",
+  "license": "https://opensource.org/licenses/MIT",
+  "spatialCoverage": "United Kingdom",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/uk-soft-play-centres-open-stats/data/by-region.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://falopass.github.io/uk-soft-play-centres-open-stats/data/regional-summary.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/uk-soft-play-centres-open-stats/data/top-cities.csv"
+    }
+  ],
+  "isBasedOn": [
+    "https://softplaymap.co.uk/"
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#f7f8fa; --card:#ffffff; --ink:#13202c; --muted:#4b5b6b; --border:#dce3ea; --accent:#7c3aed; --soft:#eef4ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:960px; margin:0 auto; padding:28px 18px 56px; }
+    .badge { display:inline-block; background:var(--soft); color:var(--accent); font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+    h1 { margin:10px 0 8px; font-size:clamp(1.55rem,3.3vw,2.1rem); line-height:1.2; }
+    .lead { margin:0; color:var(--muted); max-width:74ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:20px 0; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+    .kpi strong { display:block; font-size:1.35rem; color:var(--accent); }
+    .kpi span { font-size:12px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.12rem; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    tr:last-child td { border-bottom:none; }
+    code { background:var(--bg); padding:2px 6px; border-radius:5px; font-size:13px; }
+    footer { font-size:13px; color:var(--muted); margin-top:24px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Open Data · MIT License · Updated 2026-12-10</span>
+      <h1>UK Indoor Soft Play Centres Open Geographic Statistics</h1>
+      <p class="lead">Open JSON and CSV regional and city distribution of 879 UK indoor soft play centres across 190 regions and local authorities.</p>
+      <div class="actions">
+        <a class="btn primary" href="data/by-region.csv">Download by-region.csv (2.8 KB)</a>
+        <a class="btn primary" href="data/regional-summary.json">Download regional-summary.json (20.2 KB)</a>
+        <a class="btn primary" href="data/top-cities.csv">Download top-cities.csv (3.5 KB)</a>
+        <a class="btn" href="https://softplaymap.co.uk/">Open Interactive Resource (Soft Play Map)</a>
+        <a class="btn" href="https://github.com/falopass/uk-soft-play-centres-open-stats">GitHub Repository</a>
+        <a class="btn" href="https://falopass.github.io/">All Open Datasets</a>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><strong>150</strong><span>Rows in primary CSV table</span></div>
+      <div class="kpi"><strong>3</strong><span>Machine-readable files (JSON/CSV)</span></div>
+      <div class="kpi"><strong>MIT</strong><span>Open reuse license</span></div>
+      <div class="kpi"><strong>United Kingdom</strong><span>Geographic scope</span></div>
+    </div>
+
+    <section>
+      <h2>Dataset Preview</h2>
+      <p class="lead" style="margin-bottom:12px;">Showing first 25 of 150 rows from <code>data/top-cities.csv</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>city</th><th>region</th><th>venue_count</th></tr></thead>
+          <tbody>
+          <tr><td>London</td><td>Greenwich</td><td>79</td></tr>
+          <tr><td>Glasgow</td><td>Glasgow City</td><td>21</td></tr>
+          <tr><td>Bristol</td><td>South Gloucestershire</td><td>15</td></tr>
+          <tr><td>Sheffield</td><td>Sheffield</td><td>12</td></tr>
+          <tr><td>Nottingham</td><td>Nottingham</td><td>12</td></tr>
+          <tr><td>Southampton</td><td>Southampton</td><td>12</td></tr>
+          <tr><td>Birmingham</td><td>Solihull</td><td>11</td></tr>
+          <tr><td>Leicester</td><td>Leicester</td><td>10</td></tr>
+          <tr><td>Liverpool</td><td>Liverpool</td><td>8</td></tr>
+          <tr><td>Leeds</td><td>Leeds</td><td>7</td></tr>
+          <tr><td>Warrington</td><td>Warrington</td><td>7</td></tr>
+          <tr><td>Bradford</td><td>Bradford</td><td>7</td></tr>
+          <tr><td>Doncaster</td><td>Doncaster</td><td>6</td></tr>
+          <tr><td>Manchester</td><td>Bury</td><td>6</td></tr>
+          <tr><td>Derby</td><td>Derby</td><td>6</td></tr>
+          <tr><td>Milton Keynes</td><td>Milton Keynes</td><td>6</td></tr>
+          <tr><td>Rotherham</td><td>Rotherham</td><td>6</td></tr>
+          <tr><td>Wigan</td><td>Wigan</td><td>6</td></tr>
+          <tr><td>Crawley</td><td>West Sussex</td><td>6</td></tr>
+          <tr><td>Halifax</td><td>Calderdale</td><td>5</td></tr>
+          <tr><td>Stockport</td><td>Stockport</td><td>5</td></tr>
+          <tr><td>Cardiff</td><td>Cardiff</td><td>5</td></tr>
+          <tr><td>Northwich</td><td>Cheshire West and Chester</td><td>5</td></tr>
+          <tr><td>Peterborough</td><td>Peterborough</td><td>5</td></tr>
+          <tr><td>Walsall</td><td>Walsall</td><td>5</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interactive Explorer &amp; Attribution</h2>
+      <p>
+        This open dataset accompanies <a href="https://softplaymap.co.uk/">Soft Play Map (softplaymap.co.uk)</a>,
+        where the complete interactive calculator or map is updated continuously without login walls.
+        Run <code>python3 scripts/inspect_dataset.py</code> locally to validate every file in <code>data/</code>.
+      </p>
+    </section>
+
+    <footer>
+      Published under the MIT License · Source: <a href="https://softplaymap.co.uk/">softplaymap.co.uk</a> ·
+      <a href="https://falopass.github.io/">Open Data Catalog</a>
+    </footer>
+  </main>
+</body>
+</html>
